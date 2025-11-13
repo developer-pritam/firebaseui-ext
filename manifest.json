@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Firestore Panel Dragger",
+  "version": "1.0",
+  "description": "Adds draggable panel handles inside Firebase Firestore console.",
+  "permissions": [
+    "scripting",
+    "activeTab"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://console.firebase.google.com/u/*/project/*/firestore*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "author": "Developer Pritam"
+}
